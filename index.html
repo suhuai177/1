@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#f7f6f1" />
+    <title>雾绿记账 · 下载</title>
+    <meta name="description" content="雾绿记账：简洁、低饱和的个人收支记录工具。支持 Android 8.0 及以上。" />
+    <style>
+      :root {
+        --bg: #f7f6f1;
+        --surface: #ffffff;
+        --text: #2d3430;
+        --muted: #7a827d;
+        --faint: #a8aea9;
+        --primary: #647f76;
+        --primary-dark: #4f6a61;
+        --primary-soft: #e8efeb;
+        --border: #e5e3db;
+        --income: #58846b;
+        --expense: #b27567;
+      }
+      * { box-sizing: border-box; }
+      html, body { margin: 0; padding: 0; }
+      body {
+        background: var(--bg);
+        color: var(--text);
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif;
+        font-size: 15px;
+        line-height: 1.55;
+      }
+      a { color: inherit; }
+      .page { max-width: 720px; margin: 0 auto; padding: 46px 22px 30px; }
+      .hero { text-align: center; }
+      .icon {
+        width: 92px;
+        height: 92px;
+        border-radius: 26px;
+        border: 1px solid var(--border);
+        display: block;
+        margin: 0 auto 18px;
+      }
+      h1 { margin: 0; font-size: 36px; line-height: 1.15; letter-spacing: -0.5px; }
+      .tagline { margin: 10px 0 0; color: var(--muted); font-size: 15px; }
+      .download {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 8px;
+        margin-top: 25px;
+        padding: 15px 25px;
+        border-radius: 15px;
+        background: var(--primary);
+        color: #fff;
+        font-size: 17px;
+        font-weight: 600;
+        text-decoration: none;
+        box-shadow: 0 5px 18px rgba(45, 52, 48, 0.12);
+      }
+      .download span { font-size: 13px; font-weight: 500; opacity: 0.85; }
+      .meta { margin: 11px 0 0; color: var(--faint); font-size: 12px; }
+      .section-title { margin: 38px 0 12px; font-size: 17px; font-weight: 600; }
+      .features { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+      .card {
+        display: block;
+        padding: 17px;
+        border: 1px solid var(--border);
+        border-radius: 17px;
+        background: var(--surface);
+      }
+      .card h3 { margin: 0 0 5px; font-size: 15px; font-weight: 600; }
+      .card p { margin: 0; color: var(--muted); font-size: 13px; line-height: 1.7; }
+      .steps {
+        margin: 0;
+        padding: 18px 20px 18px 38px;
+        border: 1px solid var(--border);
+        border-radius: 17px;
+        background: var(--surface);
+        color: var(--muted);
+        font-size: 13px;
+      }
+      .steps li + li { margin-top: 8px; }
+      .note {
+        margin-top: 16px;
+        padding: 15px 17px;
+        border-radius: 15px;
+        background: var(--primary-soft);
+        color: var(--primary-dark);
+        font-size: 13px;
+        line-height: 1.75;
+      }
+      .footer { margin-top: 30px; text-align: center; color: var(--faint); font-size: 11px; }
+      @media (max-width: 520px) {
+        .page { padding-top: 34px; }
+        h1 { font-size: 31px; }
+        .features { grid-template-columns: 1fr; }
+      }
+    </style>
+  </head>
+  <body>
+    <main class="page">
+      <section class="hero">
+        <img class="icon" src="icon.png" alt="雾绿记账应用图标" />
+        <h1>雾绿记账</h1>
+        <p class="tagline">简洁、低饱和、轻量的个人收支记录</p>
+        <a class="download" href="MistGreenLedger.apk?v=1.0.7" download="雾绿记账.apk">
+          下载 Android 版 <span>v1.0.7</span>
+        </a>
+        <p class="meta">Android 8.0 及以上 · 约 90 KB · 无需账号</p>
+      </section>
+
+      <h2 class="section-title">能做什么</h2>
+      <section class="features">
+        <div class="card">
+          <h3>一眼看清收支</h3>
+          <p>今天、本月、今年的收入和支出；剩余单独显示，不抢收支信息。</p>
+        </div>
+        <div class="card">
+          <h3>两级分类</h3>
+          <p>收入和支出各有分类体系；二级分类记账，统计时自动归到一级分类。</p>
+        </div>
+        <div class="card">
+          <h3>本地保存</h3>
+          <p>账单只存在手机本地，不需要登录账号，也不会自动上传云端。</p>
+        </div>
+        <div class="card">
+          <h3>应用内更新</h3>
+          <p>安装后不需要反复下载 APK；检测到新版时会在应用内提示更新。</p>
+        </div>
+      </section>
+
+      <h2 class="section-title">怎么安装</h2>
+      <ol class="steps">
+        <li>点击上面的按钮下载 Android 安装包。</li>
+        <li>如果手机提示“未知来源”，允许浏览器或文件管理器安装应用。</li>
+        <li>安装后打开「雾绿记账」，账单数据只保存在本机。</li>
+      </ol>
+
+      <div class="note">
+        这是一个个人自用的小记账应用，未上架应用市场。安装后可在「设置 → 检查更新」里获取后续版本。
+      </div>
+
+      <div class="footer">雾绿记账 · 当前版本 1.0.7</div>
+    </main>
+  </body>
+</html>
