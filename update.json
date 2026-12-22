@@ -1,7 +1,7 @@
 {
-  "version": "1.0.4",
-  "zip_url": "https://raw.githubusercontent.com/suhuai177/1/main/PocketLedger-update-1.0.4.zip",
-  "zip_url_alt": "https://cdn.jsdelivr.net/gh/suhuai177/1@main/PocketLedger-update-1.0.4.zip",
-  "sha256": "81ebd5e0b79682543cd40deb146ca345c8c603f0b2cd31e3e4dfeabc8272acdf",
-  "notes": "新增首页时间栏显示开关：今天 / 本月 / 今年可以自由勾选组合。"
+  "version": "1.0.5",
+  "zip_url": "https://raw.githubusercontent.com/suhuai177/1/main/PocketLedger-update-1.0.5.zip",
+  "zip_url_alt": "https://cdn.jsdelivr.net/gh/suhuai177/1@main/PocketLedger-update-1.0.5.zip",
+  "sha256": "12bd5e6ab22e023c95acfe3b0d459f162478749b27478ceccb2cc64d41dc046c",
+  "notes": "首页卡片只显示收入和支出，剩余单独显示在下方。"
 }
