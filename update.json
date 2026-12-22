@@ -1,7 +1,7 @@
 {
-  "version": "1.0.5",
-  "zip_url": "https://raw.githubusercontent.com/suhuai177/1/main/PocketLedger-update-1.0.5.zip",
-  "zip_url_alt": "https://cdn.jsdelivr.net/gh/suhuai177/1@main/PocketLedger-update-1.0.5.zip",
-  "sha256": "12bd5e6ab22e023c95acfe3b0d459f162478749b27478ceccb2cc64d41dc046c",
-  "notes": "首页卡片只显示收入和支出，剩余单独显示在下方。"
+  "version": "1.0.6",
+  "zip_url": "https://raw.githubusercontent.com/suhuai177/1/main/PocketLedger-update-1.0.6.zip",
+  "zip_url_alt": "https://cdn.jsdelivr.net/gh/suhuai177/1@main/PocketLedger-update-1.0.6.zip",
+  "sha256": "eb1e6a112e43077e5141905e99736bf2f472e8593e1d641055ee9e020f756bb5",
+  "notes": "统计页改版：删除顶部汇总卡，改为条形占比图和二级分类标签。"
 }
