@@ -1,7 +1,7 @@
 {
-  "version": "1.0.6",
-  "zip_url": "https://raw.githubusercontent.com/suhuai177/1/main/PocketLedger-update-1.0.6.zip",
-  "zip_url_alt": "https://cdn.jsdelivr.net/gh/suhuai177/1@main/PocketLedger-update-1.0.6.zip",
-  "sha256": "eb1e6a112e43077e5141905e99736bf2f472e8593e1d641055ee9e020f756bb5",
-  "notes": "统计页改版：删除顶部汇总卡，改为条形占比图和二级分类标签。"
+  "version": "1.0.7",
+  "zip_url": "https://raw.githubusercontent.com/suhuai177/1/main/PocketLedger-update-1.0.7.zip",
+  "zip_url_alt": "https://cdn.jsdelivr.net/gh/suhuai177/1@main/PocketLedger-update-1.0.7.zip",
+  "sha256": "215b539acf61a24eb18064de6cf25961fb56e85daf57a661b8749649af503a76",
+  "notes": "新增开屏动画：雾绿色叶子从小生长并舒展，下方显示「雾绿记账」。"
 }
