@@ -1,7 +1,7 @@
 {
-  "version": "1.0.2",
-  "zip_url": "https://raw.githubusercontent.com/suhuai177/1/main/PocketLedger-update-1.0.2.zip",
-  "zip_url_alt": "https://cdn.jsdelivr.net/gh/suhuai177/1@main/PocketLedger-update-1.0.2.zip",
-  "sha256": "cb710308500b882660e7112f06ea110bedd2643790cfe497047ff7550629a9e9",
-  "notes": "应用内更新功能测试版本。更新后版本号显示为 1.0.2，功能与 1.0.1 相同。"
+  "version": "1.0.4",
+  "zip_url": "https://raw.githubusercontent.com/suhuai177/1/main/PocketLedger-update-1.0.4.zip",
+  "zip_url_alt": "https://cdn.jsdelivr.net/gh/suhuai177/1@main/PocketLedger-update-1.0.4.zip",
+  "sha256": "81ebd5e0b79682543cd40deb146ca345c8c603f0b2cd31e3e4dfeabc8272acdf",
+  "notes": "新增首页时间栏显示开关：今天 / 本月 / 今年可以自由勾选组合。"
 }
