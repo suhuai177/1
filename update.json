@@ -1,4 +1,7 @@
 {
-  "version": "1.0.1",
-  "notes": "当前为最新版本。"
+  "version": "1.0.2",
+  "zip_url": "https://raw.githubusercontent.com/suhuai177/1/main/PocketLedger-update-1.0.2.zip",
+  "zip_url_alt": "https://cdn.jsdelivr.net/gh/suhuai177/1@main/PocketLedger-update-1.0.2.zip",
+  "sha256": "cb710308500b882660e7112f06ea110bedd2643790cfe497047ff7550629a9e9",
+  "notes": "应用内更新功能测试版本。更新后版本号显示为 1.0.2，功能与 1.0.1 相同。"
 }
